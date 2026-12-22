@@ -1,0 +1,896 @@
+{
+  "organization_show": [
+    "GET",
+    "/v1/organization",
+    200,
+    {},
+    {
+      "id": 1,
+      "name": "sample",
+      "ulid": "sample",
+      "default_currency": "sample",
+      "api_key": {
+        "id": "sample",
+        "mode": "test"
+      },
+      "sdk_url": "sample"
+    }
+  ],
+  "offers_index": [
+    "GET",
+    "/v1/offers",
+    200,
+    {},
+    {
+      "data": [
+        {
+          "id": "sample",
+          "slug": "sample",
+          "name": "sample",
+          "status": "sample",
+          "test_mode": true,
+          "checkout_url": "sample",
+          "price_lookup_keys": [
+            "sample"
+          ],
+          "price_ids": [
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "products_store": [
+    "POST",
+    "/v1/products",
+    200,
+    {
+      "body": {
+        "name": "sample"
+      }
+    },
+    {
+      "id": "sample",
+      "uuid": "sample",
+      "lookup_key": "sample",
+      "name": "sample",
+      "description": "sample",
+      "status": "sample",
+      "source": "sample",
+      "created_at": "sample"
+    }
+  ],
+  "prices_index": [
+    "GET",
+    "/v1/prices",
+    200,
+    {},
+    {
+      "data": [
+        {
+          "id": 1,
+          "lookup_key": "sample",
+          "name": "sample",
+          "product": {
+            "id": 1,
+            "name": "sample",
+            "lookup_key": "sample"
+          },
+          "amount_cents": 1,
+          "currency": "sample",
+          "recurring": {
+            "interval": "sample",
+            "interval_count": 1
+          },
+          "trial_period_days": 1,
+          "active": true
+        }
+      ]
+    }
+  ],
+  "prices_store": [
+    "POST",
+    "/v1/prices",
+    200,
+    {
+      "body": {
+        "amount_cents": 1,
+        "currency": "sample"
+      }
+    },
+    {
+      "id": "sample",
+      "lookup_key": "sample",
+      "amount_cents": 1,
+      "currency": "sample",
+      "product_id": "sample",
+      "trial_period_days": "sample",
+      "metadata": "sample",
+      "bindings": "sample"
+    }
+  ],
+  "discounts_index": [
+    "GET",
+    "/v1/discounts",
+    200,
+    {},
+    {
+      "data": [
+        {
+          "id": 1,
+          "uuid": "sample",
+          "code": "sample",
+          "name": "sample",
+          "discount_type": "percent",
+          "percent_off": "sample",
+          "amount_off_cents": 1,
+          "currency": "sample",
+          "frequency": "once",
+          "frequency_duration": 1,
+          "expires_at": "sample",
+          "usage_limit": 1,
+          "times_redeemed": 1,
+          "reusable": true,
+          "limited_price_ids": [
+            1
+          ],
+          "source": "sample",
+          "status": "active",
+          "links": [
+            {
+              "id": 1,
+              "system": "sample",
+              "site": "sample",
+              "external_type": "sample",
+              "external_id": "sample",
+              "external_name": "sample",
+              "external_url": "sample",
+              "role": "sample"
+            }
+          ],
+          "created_at": "sample"
+        }
+      ]
+    }
+  ],
+  "discounts_store": [
+    "POST",
+    "/v1/discounts",
+    200,
+    {
+      "body": {
+        "code": "sample",
+        "name": "sample",
+        "discount_type": "percent",
+        "frequency": "once"
+      }
+    },
+    {
+      "id": 1,
+      "uuid": "sample",
+      "code": "sample",
+      "name": "sample",
+      "discount_type": "percent",
+      "percent_off": "sample",
+      "amount_off_cents": 1,
+      "currency": "sample",
+      "frequency": "once",
+      "frequency_duration": 1,
+      "expires_at": "sample",
+      "usage_limit": 1,
+      "times_redeemed": 1,
+      "reusable": true,
+      "limited_price_ids": [
+        1
+      ],
+      "source": "sample",
+      "status": "active",
+      "links": [
+        {
+          "id": 1,
+          "system": "sample",
+          "site": "sample",
+          "external_type": "sample",
+          "external_id": "sample",
+          "external_name": "sample",
+          "external_url": "sample",
+          "role": "sample"
+        }
+      ],
+      "created_at": "sample"
+    }
+  ],
+  "discounts_destroy": [
+    "DELETE",
+    "/v1/discounts/{code}",
+    200,
+    {
+      "code": "sample"
+    },
+    {
+      "ok": true
+    }
+  ],
+  "links_index": [
+    "GET",
+    "/v1/links",
+    200,
+    {},
+    {
+      "data": [
+        {
+          "id": 1,
+          "system": "sample",
+          "site": "sample",
+          "external_type": "sample",
+          "external_id": "sample",
+          "external_name": "sample",
+          "external_url": "sample",
+          "role": "sample",
+          "price": {
+            "id": 1,
+            "lookup_key": "sample",
+            "name": "sample",
+            "product": {
+              "id": 1,
+              "name": "sample",
+              "lookup_key": "sample"
+            },
+            "amount_cents": 1,
+            "currency": "sample",
+            "recurring": {
+              "interval": "sample",
+              "interval_count": 1
+            },
+            "trial_period_days": 1,
+            "active": true
+          },
+          "snapshot": {},
+          "drift": [
+            {
+              "field": "sample",
+              "plandalf": null,
+              "external": null
+            }
+          ],
+          "drift_acknowledged": true,
+          "updated_at": "sample"
+        }
+      ]
+    }
+  ],
+  "links_store": [
+    "POST",
+    "/v1/links",
+    200,
+    {
+      "body": {
+        "system": "sample",
+        "site": "sample",
+        "external_type": "sample",
+        "external_id": "sample",
+        "price_id": 1
+      }
+    },
+    {
+      "id": 1,
+      "system": "sample",
+      "site": "sample",
+      "external_type": "sample",
+      "external_id": "sample",
+      "external_name": "sample",
+      "external_url": "sample",
+      "role": "sample",
+      "price": {
+        "id": 1,
+        "lookup_key": "sample",
+        "name": "sample",
+        "product": {
+          "id": 1,
+          "name": "sample",
+          "lookup_key": "sample"
+        },
+        "amount_cents": 1,
+        "currency": "sample",
+        "recurring": {
+          "interval": "sample",
+          "interval_count": 1
+        },
+        "trial_period_days": 1,
+        "active": true
+      },
+      "snapshot": {},
+      "drift": [
+        {
+          "field": "sample",
+          "plandalf": null,
+          "external": null
+        }
+      ],
+      "drift_acknowledged": true,
+      "updated_at": "sample"
+    }
+  ],
+  "links_refresh": [
+    "POST",
+    "/v1/links/refresh",
+    200,
+    {
+      "body": {
+        "system": "sample",
+        "site": "sample",
+        "external_type": "sample",
+        "external_id": "sample"
+      }
+    },
+    {
+      "data": [
+        {
+          "id": 1,
+          "system": "sample",
+          "site": "sample",
+          "external_type": "sample",
+          "external_id": "sample",
+          "external_name": "sample",
+          "external_url": "sample",
+          "role": "sample",
+          "price": {
+            "id": 1,
+            "lookup_key": "sample",
+            "name": "sample",
+            "product": {
+              "id": 1,
+              "name": "sample",
+              "lookup_key": "sample"
+            },
+            "amount_cents": 1,
+            "currency": "sample",
+            "recurring": {
+              "interval": "sample",
+              "interval_count": 1
+            },
+            "trial_period_days": 1,
+            "active": true
+          },
+          "snapshot": {},
+          "drift": [
+            {
+              "field": "sample",
+              "plandalf": null,
+              "external": null
+            }
+          ],
+          "drift_acknowledged": true,
+          "updated_at": "sample"
+        }
+      ]
+    }
+  ],
+  "links_acknowledge": [
+    "POST",
+    "/v1/links/{link}/acknowledge",
+    200,
+    {
+      "link": 1
+    },
+    {
+      "id": 1,
+      "system": "sample",
+      "site": "sample",
+      "external_type": "sample",
+      "external_id": "sample",
+      "external_name": "sample",
+      "external_url": "sample",
+      "role": "sample",
+      "price": {
+        "id": 1,
+        "lookup_key": "sample",
+        "name": "sample",
+        "product": {
+          "id": 1,
+          "name": "sample",
+          "lookup_key": "sample"
+        },
+        "amount_cents": 1,
+        "currency": "sample",
+        "recurring": {
+          "interval": "sample",
+          "interval_count": 1
+        },
+        "trial_period_days": 1,
+        "active": true
+      },
+      "snapshot": {},
+      "drift": [
+        {
+          "field": "sample",
+          "plandalf": null,
+          "external": null
+        }
+      ],
+      "drift_acknowledged": true,
+      "updated_at": "sample"
+    }
+  ],
+  "links_destroy": [
+    "DELETE",
+    "/v1/links/{link}",
+    200,
+    {
+      "link": 1
+    },
+    {
+      "id": 1,
+      "deleted": true
+    }
+  ],
+  "checkouts_index": [
+    "GET",
+    "/v1/checkouts",
+    200,
+    {},
+    {
+      "data": [
+        {
+          "id": "sample",
+          "status": "sample",
+          "expires_at": "sample",
+          "finalized_at": "sample",
+          "metadata": {},
+          "discounts": [
+            null
+          ],
+          "properties": {},
+          "line_items": [
+            {
+              "id": "sample",
+              "quantity": 1
+            }
+          ],
+          "total": 1,
+          "taxes": 1,
+          "inclusive_taxes": 1,
+          "subtotal": 1,
+          "currency": "sample",
+          "cart_template_url": "sample",
+          "payment_confirmed_at": "sample",
+          "payment_method_locked": true
+        }
+      ],
+      "path": "sample",
+      "per_page": 1,
+      "next_cursor": "sample",
+      "next_page_url": "sample",
+      "prev_cursor": "sample",
+      "prev_page_url": "sample"
+    }
+  ],
+  "checkouts_store": [
+    "POST",
+    "/v1/checkouts",
+    201,
+    {
+      "body": {
+        "offer": "sample"
+      }
+    },
+    {
+      "session": "sample",
+      "token": "sample"
+    }
+  ],
+  "checkouts_show": [
+    "GET",
+    "/v1/checkouts/{checkout}",
+    200,
+    {
+      "checkout": "sample"
+    },
+    {
+      "id": "sample",
+      "status": "sample",
+      "expires_at": "sample",
+      "finalized_at": "sample",
+      "metadata": {},
+      "discounts": [
+        null
+      ],
+      "properties": {},
+      "line_items": [
+        {
+          "id": "sample",
+          "quantity": 1
+        }
+      ],
+      "total": 1,
+      "taxes": 1,
+      "inclusive_taxes": 1,
+      "subtotal": 1,
+      "currency": "sample",
+      "cart_template_url": "sample",
+      "payment_confirmed_at": "sample",
+      "payment_method_locked": true
+    }
+  ],
+  "customers_show": [
+    "GET",
+    "/v1/customers/{customer}",
+    200,
+    {
+      "customer": 1
+    },
+    {
+      "id": "sample",
+      "reference_id": "sample",
+      "name": "sample",
+      "email": "sample",
+      "currency": "sample",
+      "timezone": "sample",
+      "has_default_payment_method": true,
+      "is_new_customer": true,
+      "created_at": "sample"
+    }
+  ],
+  "subscriptions_show": [
+    "GET",
+    "/v1/subscriptions/{subscription}",
+    200,
+    {
+      "subscription": "sample"
+    },
+    {
+      "object": "subscription",
+      "id": "sample",
+      "status": "sample",
+      "current_period_end": "sample",
+      "cancel_at_period_end": true,
+      "cancel_at": "sample",
+      "canceled_at": "sample",
+      "ended_at": "sample",
+      "livemode": "sample",
+      "invoice": "sample",
+      "customer": {
+        "id": 1,
+        "email": "sample",
+        "name": "sample",
+        "external_id": "sample"
+      },
+      "items": "sample",
+      "recovery": "sample"
+    }
+  ],
+  "subscriptions_cancel": [
+    "POST",
+    "/v1/subscriptions/{subscription}/cancel",
+    200,
+    {
+      "subscription": "sample"
+    },
+    {
+      "object": "subscription",
+      "id": "sample",
+      "status": "sample",
+      "current_period_end": "sample",
+      "cancel_at_period_end": true,
+      "cancel_at": "sample",
+      "canceled_at": "sample",
+      "ended_at": "sample",
+      "livemode": "sample",
+      "invoice": "sample",
+      "customer": {
+        "id": 1,
+        "email": "sample",
+        "name": "sample",
+        "external_id": "sample"
+      },
+      "items": "sample"
+    }
+  ],
+  "webhook_endpoints_index": [
+    "GET",
+    "/v1/webhook_endpoints",
+    200,
+    {},
+    {
+      "data": [
+        {
+          "id": 1,
+          "url": "sample",
+          "events": [
+            "sample"
+          ],
+          "mode": "sample",
+          "status": "sample",
+          "description": "sample",
+          "created_at": "sample"
+        }
+      ]
+    }
+  ],
+  "webhook_endpoints_store": [
+    "POST",
+    "/v1/webhook_endpoints",
+    200,
+    {
+      "body": {
+        "url": "sample",
+        "events": [
+          "*"
+        ]
+      }
+    },
+    {
+      "id": 1,
+      "url": "sample",
+      "events": [
+        "sample"
+      ],
+      "mode": "sample",
+      "status": "sample",
+      "description": "sample",
+      "created_at": "sample",
+      "secret": "sample"
+    }
+  ],
+  "webhook_endpoints_destroy": [
+    "DELETE",
+    "/v1/webhook_endpoints/{webhookEndpoint}",
+    200,
+    {
+      "webhook_endpoint": 1
+    },
+    {
+      "id": 1,
+      "deleted": true
+    }
+  ],
+  "affiliate_sales_store": [
+    "POST",
+    "/v1/affiliate/sales",
+    200,
+    {
+      "body": {
+        "source": "sample",
+        "external_id": "sample",
+        "currency": "sample",
+        "amount_cents": 1
+      }
+    },
+    {
+      "id": "sample",
+      "attribution": {
+        "method": "sample",
+        "partner": {
+          "code": "sample"
+        }
+      },
+      "commission": {
+        "status": "sample",
+        "skip_reason": "sample",
+        "amount_cents": 1,
+        "approves_at": "sample"
+      },
+      "refunded_cents": 1
+    }
+  ],
+  "affiliate_refunds_store": [
+    "POST",
+    "/v1/affiliate/refunds",
+    200,
+    {
+      "body": {
+        "source": "sample",
+        "sale_external_id": "sample",
+        "external_id": "sample",
+        "amount_cents": 1
+      }
+    },
+    {
+      "id": "sample",
+      "attribution": {
+        "method": "sample",
+        "partner": {
+          "code": "sample"
+        }
+      },
+      "commission": {
+        "status": "sample",
+        "skip_reason": "sample",
+        "amount_cents": 1,
+        "approves_at": "sample"
+      },
+      "refunded_cents": 1
+    }
+  ],
+  "affiliate_credits_store": [
+    "POST",
+    "/v1/affiliate/credits",
+    200,
+    {
+      "body": {
+        "source": "sample",
+        "sale_external_id": "sample",
+        "external_id": "sample",
+        "amount_cents": 1
+      }
+    },
+    {
+      "id": "sample",
+      "attribution": {
+        "method": "sample",
+        "partner": {
+          "code": "sample"
+        }
+      },
+      "commission": {
+        "status": "sample",
+        "skip_reason": "sample",
+        "amount_cents": 1,
+        "approves_at": "sample"
+      },
+      "refunded_cents": 1
+    }
+  ],
+  "affiliate_disputes_store": [
+    "POST",
+    "/v1/affiliate/disputes",
+    200,
+    {
+      "body": {
+        "source": "sample",
+        "sale_external_id": "sample",
+        "external_id": "sample",
+        "amount_cents": 1
+      }
+    },
+    {
+      "id": "sample",
+      "attribution": {
+        "method": "sample",
+        "partner": {
+          "code": "sample"
+        }
+      },
+      "commission": {
+        "status": "sample",
+        "skip_reason": "sample",
+        "amount_cents": 1,
+        "approves_at": "sample"
+      },
+      "refunded_cents": 1
+    }
+  ],
+  "affiliate_disputes_won": [
+    "POST",
+    "/v1/affiliate/disputes/{externalId}/won",
+    200,
+    {
+      "external_id": "sample",
+      "body": {
+        "source": "sample",
+        "sale_external_id": "sample",
+        "external_id": "sample",
+        "amount_cents": 1
+      }
+    },
+    {
+      "id": "sample",
+      "attribution": {
+        "method": "sample",
+        "partner": {
+          "code": "sample"
+        }
+      },
+      "commission": {
+        "status": "sample",
+        "skip_reason": "sample",
+        "amount_cents": 1,
+        "approves_at": "sample"
+      },
+      "refunded_cents": 1
+    }
+  ],
+  "affiliate_disputes_lost": [
+    "POST",
+    "/v1/affiliate/disputes/{externalId}/lost",
+    200,
+    {
+      "external_id": "sample",
+      "body": {
+        "source": "sample",
+        "sale_external_id": "sample",
+        "external_id": "sample",
+        "amount_cents": 1
+      }
+    },
+    {
+      "id": "sample",
+      "attribution": {
+        "method": "sample",
+        "partner": {
+          "code": "sample"
+        }
+      },
+      "commission": {
+        "status": "sample",
+        "skip_reason": "sample",
+        "amount_cents": 1,
+        "approves_at": "sample"
+      },
+      "refunded_cents": 1
+    }
+  ],
+  "affiliate_disputes_warning_closed": [
+    "POST",
+    "/v1/affiliate/disputes/{externalId}/warning_closed",
+    200,
+    {
+      "external_id": "sample",
+      "body": {
+        "source": "sample",
+        "sale_external_id": "sample",
+        "external_id": "sample",
+        "amount_cents": 1
+      }
+    },
+    {
+      "id": "sample",
+      "attribution": {
+        "method": "sample",
+        "partner": {
+          "code": "sample"
+        }
+      },
+      "commission": {
+        "status": "sample",
+        "skip_reason": "sample",
+        "amount_cents": 1,
+        "approves_at": "sample"
+      },
+      "refunded_cents": 1
+    }
+  ],
+  "site_connection_show": [
+    "GET",
+    "/v1/site-connection",
+    200,
+    {},
+    {
+      "client_id": "sample",
+      "site_url": "sample",
+      "mode": "sample",
+      "api_url": "sample",
+      "host_url": "sample",
+      "domain": "sample",
+      "sdk_url": "sample",
+      "organization": {
+        "id": 1,
+        "name": "sample"
+      }
+    }
+  ],
+  "site_connection_destroy": [
+    "DELETE",
+    "/v1/site-connection",
+    200,
+    {},
+    {
+      "revoked": true
+    }
+  ],
+  "site_connection_identity": [
+    "POST",
+    "/v1/site-connection/identity",
+    200,
+    {
+      "body": {
+        "sub": "sample",
+        "email": "sample",
+        "name": "sample"
+      }
+    },
+    {
+      "token": "sample"
+    }
+  ]
+}
